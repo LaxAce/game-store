@@ -1,0 +1,34 @@
+GET http://localhost:5173/games
+
+###
+GET http://localhost:5173/games/2
+
+###
+POST  http://localhost:5173/games
+Content-Type: application/json
+
+{
+    "name": "GTA VI",
+    "GenreId": 2,
+    "Price": 99.99,
+    "ReleaseDate": "2026-12-20"
+}
+
+
+###
+PUT   http://localhost:5173/games/2
+Content-Type: application/json
+
+{
+    "name": "Assassins Creed II",
+    "GenreId": 1,
+    "Price": 29.99,
+    "ReleaseDate": "2021-11-18"
+}
+
+###
+DELETE  http://localhost:5173/games/6
+
+# ======= Genre
+###
+GET http://localhost:5173/genres
